@@ -202,7 +202,7 @@ header .btn{min-height:42px;padding:0 16px}
 
 /* recorrido */
 .tour{position:relative;margin-top:44px;border-radius:var(--r);overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 60px -30px #0007}
-.tour video{width:100%;height:100%;display:block;object-fit:cover}
+.tour video{width:100%;height:100%;display:block;object-fit:cover;cursor:pointer}
 .tour .play{position:absolute;inset:0;border:0;background:linear-gradient(180deg,#0000 40%,#0008);color:#fff;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;font:inherit}
 .tour .play span{width:clamp(64px,8vw,92px);height:clamp(64px,8vw,92px);border-radius:50%;background:var(--sol);color:#1f2328;display:grid;place-items:center;box-shadow:0 10px 30px #0006;transition:transform .2s}
 .tour .play span svg{width:42%;height:42%;margin-left:6%}
@@ -395,11 +395,11 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head"><h2>Recorrido por el predio</h2><p class="lead">Caminá con nosotros entre senderos, juegos para chicos, cabañas, palmeras y piletas.</p></div>
     <div class="tour" id="tour">
-      <video id="tourVid" preload="none" playsinline poster="img/recorrido-poster.jpg?v=4" aria-label="Video del recorrido por el predio">
-        <source src="img/recorrido-720.mp4?v=4" type="video/mp4" media="(max-width: 900px)">
-        <source src="img/recorrido.mp4?v=4" type="video/mp4">
+      <video id="tourVid" preload="none" playsinline muted disablepictureinpicture poster="img/recorrido-poster.jpg?v=4" aria-label="Video del recorrido por el predio">
+        <source src="img/recorrido-720.mp4?v=5" type="video/mp4" media="(max-width: 900px)">
+        <source src="img/recorrido.mp4?v=5" type="video/mp4">
       </video>
-      <button class="play" id="tourPlay" aria-label="Reproducir el recorrido"><span><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span><b>Ver recorrido</b><small>36 segundos</small></button>
+      <button class="play" id="tourPlay" aria-label="Reproducir el recorrido"><span><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span><b>Ver recorrido</b><small>36 segundos · sin sonido</small></button>
     </div>
     <ul class="hl">
       <li><b>Mucho verde</b>Pasto, sombra y palmeras alrededor de cada cabaña</li>
@@ -528,7 +528,7 @@ document.querySelectorAll('.reel').forEach((r,n)=>{
 document.querySelectorAll('.reel').forEach(r=>{const upd=()=>{const a=r.querySelector('img.on')||r.querySelector('img');if(a)r.style.setProperty('--fill',`url("${a.getAttribute('src')}")`)};upd();new MutationObserver(upd).observe(r,{subtree:true,attributes:true,attributeFilter:['class']})});
 
 /* recorrido */
-{const t=$('tour'),v=$('tourVid');$('tourPlay').onclick=()=>{t.classList.add('on');v.controls=true;v.play().catch(()=>{})};v.addEventListener('play',()=>{t.classList.add('on');if(!hv.paused)hv.pause()});v.addEventListener('ended',()=>{t.classList.remove('on');hv.play().catch(()=>{})})}
+{const t=$('tour'),v=$('tourVid');v.muted=true;const go=()=>{t.classList.add('on');v.play().catch(()=>{})};$('tourPlay').onclick=go;v.addEventListener('click',()=>{if(v.paused)v.play().catch(()=>{});else{v.pause();t.classList.remove('on')}});v.addEventListener('play',()=>{t.classList.add('on');if(!hv.paused)hv.pause()});v.addEventListener('ended',()=>{t.classList.remove('on');v.currentTime=0;hv.play().catch(()=>{})})}
 /* galería */
 const fotos=[['drone-piletas', 'Vista aérea de las piletas'], ['cabanas-palmeras-parque', 'Cabañas, palmeras y piletas al fondo'], ['pileta-principal', 'Pileta con solarium'], ['senderos-cabanas', 'Sendero entre las cabañas'], ['recepcion-frente', 'Recepción de Cabañas del Parador'], ['cabanas-palmeras', 'Cabañas entre palmeras'], ['predio-arboleda', 'Arboleda del predio'], ['juegos', 'Juegos para chicos'], ['pileta-sombrilla', 'Sombrillas de paja junto a la pileta'], ['confiteria', 'Confitería del predio'], ['parque-piletas', 'Parque y piletas al fondo'], ['senderos-vertical', 'Senderos del predio'], ['quincho-parque', 'Quincho en el parque'], ['cabanas-nubes', 'Cabañas y parque'], ['pileta-solarium', 'Reposeras y parque'], ['arboleda', 'Arboleda y senderos'], ['cabanas-parque', 'Cabañas desde el parque'], ['parque-sol', 'Parque al sol'], ['fuego-2', 'Deck con guirnaldas de luces'], ['drone-vertical', 'Las 8 piletas desde arriba']];
 const strip=$('strip');
