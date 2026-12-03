@@ -100,10 +100,12 @@ header .btn{min-height:42px;padding:0 16px}
 @media(max-width:760px){.hero .cifras{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 
 /* cabañas: carrusel con tarjeta superpuesta */
-.car-wrap{position:relative;margin-top:48px}
-.car{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}
+.car-wrap{position:relative;margin-top:48px;width:100vw;margin-left:calc(50% - 50vw)}
+.car{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .car::-webkit-scrollbar{display:none}
-.slide{flex:0 0 min(1000px,100%);scroll-snap-align:center;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.slide .reel{aspect-ratio:auto;height:clamp(480px,78vh,820px);border-radius:0}
+.slide .reel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 45%,#0006);pointer-events:none}
 .reel{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#2a160c}
 .reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;opacity:0;transition:opacity .9s ease;transform:scale(1.02)}
 .reel img.on{opacity:1;animation:kb 3.2s ease-out forwards}
@@ -119,7 +121,7 @@ header .btn{min-height:42px;padding:0 16px}
 .reel.play .hint{opacity:0}
 @media(max-width:1060px){.reel .hint{bottom:52px}}
 @media(prefers-reduced-motion:reduce){.reel img.on{animation:none}.reel img{transition:none}}
-.slide .card{position:absolute;right:clamp(12px,4%,48px);bottom:-1px;width:min(440px,48%);background:var(--card);padding:30px;box-shadow:0 20px 50px -20px #0005;border-top:4px solid var(--sol)}
+.slide .card{position:absolute;right:max(5vw,24px);bottom:clamp(28px,6vh,64px);width:min(440px,42%);z-index:2;background:var(--card);padding:30px;box-shadow:0 20px 50px -20px #0005;border-top:4px solid var(--sol)}
 .pax{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--rio-d);font-size:14px;text-transform:none}
 .slide h3{margin:8px 0 10px}
 .slide p{color:var(--soft);font-size:16px}
@@ -132,7 +134,7 @@ header .btn{min-height:42px;padding:0 16px}
 .vf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:4px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 .vf:hover{border-color:var(--rio-d)}
 @media(max-width:420px){.inc{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1060px){.slide .card{position:static;width:auto;margin:-40px 14px 0;padding:22px}}
+@media(max-width:1060px){.slide .reel{height:clamp(320px,58vh,560px)}.slide .reel::after{display:none}.slide .card{position:static;width:auto;margin:-48px 16px 0;padding:22px}}
 .car-ctrl{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:26px}
 .car-ctrl button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .dots{display:flex;gap:8px}
