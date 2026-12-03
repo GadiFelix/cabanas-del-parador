@@ -2,16 +2,18 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabañas del Parador</title>
 <link rel="artifact-thumbnail" href="img/thumb.jpg">
-<link rel="icon" type="image/png" href="img/emblema.png">
-<link rel="apple-touch-icon" href="img/emblema.png">
+<link rel="icon" type="image/png" href="img/emblema.png?v=3">
+<link rel="apple-touch-icon" href="img/emblema.png?v=3">
 <meta name="theme-color" content="#0a72b5">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cabañas del Parador · Paraná, Entre Ríos">
 <meta property="og:description" content="33 cabañas de madera, 8 piletas con solarium, quinchos y salones para eventos de hasta 300 personas.">
-<meta property="og:image" content="img/thumb.jpg">
+<meta property="og:image" content="img/thumb.jpg?v=3">
 <meta name="description" content="Cabañas del Parador: 33 cabañas de madera para 2 a 10 personas, 8 piletas con solarium, quinchos y salones para eventos, en Paraná, Entre Ríos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,7 +80,7 @@ header .btn{min-height:42px;padding:0 16px}
 }
 
 /* hero (sin cambios) */
-.hero{position:relative;min-height:min(100svh,920px);display:grid;align-items:end;color:#fff;isolation:isolate}
+.hero{position:relative;min-height:min(100svh,1100px);display:grid;align-items:end;color:#fff;isolation:isolate}
 .hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061a2c80 0%,#061a2c26 40%,#0000 60%),linear-gradient(180deg,#0000 55%,#061a2c99 100%)}
 .hero .wrap{width:100%;padding:110px max(5vw,16px) calc(clamp(28px,4vw,56px) + 76px)}
@@ -103,7 +105,7 @@ header .btn{min-height:42px;padding:0 16px}
 .car-wrap{position:relative;margin-top:48px;width:100vw;margin-left:calc(50% - 50vw)}
 .car{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .car::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center;position:relative;overflow:hidden;isolation:isolate}
+.slide{flex:0 0 100%;scroll-snap-align:center;position:relative;overflow:hidden;isolation:isolate;background:#2a160c}
 .slide>.bg{position:absolute;inset:-40px;z-index:-1;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.55) saturate(1.1)}
 .stage{max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,72px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:center}
 .slide .reel{aspect-ratio:3/2;border-radius:var(--r);background:transparent;box-shadow:0 30px 60px -25px #000a}
@@ -263,6 +265,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 .legal{border-top:1px solid #ffffff22;margin-top:36px;padding-top:20px;font-size:14px;opacity:.7}
 .wa-float{position:fixed;right:18px;bottom:88px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px #0005}
 .wa-float svg{width:30px;height:30px}
+@media(max-width:900px){.wa-float{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.strip img{transition:none}}
 </style>
 </head>
@@ -279,7 +282,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 </svg>
 
 <header id="top">
-  <a class="brand" href="#inicio"><img src="img/emblema.png" alt=""><span class="bt">Cabañas del Parador<small>Naturaleza y servicios</small></span></a>
+  <a class="brand" href="#inicio"><img src="img/emblema.png?v=3" alt=""><span class="bt">Cabañas del Parador<small>Naturaleza y servicios</small></span></a>
   <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false"><svg class="i" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav id="nav">
     <a href="#cabanas">Cabañas</a><a href="#piletas">Piletas</a><a href="#quinchos">Quinchos</a><a href="#salones">Salones</a><a href="#predio">Recorrido</a><a href="#galeria">Galería</a><a href="#reservas">Contacto</a>
@@ -288,9 +291,9 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 </header>
 
 <section class="hero" id="inicio">
-  <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-label="Video aéreo del predio: piletas, juegos y cabañas entre árboles">
-    <source src="img/hero-720.mp4" type="video/mp4" media="(max-width: 900px)">
-    <source src="img/hero.mp4" type="video/mp4">
+  <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg?v=3" aria-label="Video aéreo del predio: piletas, juegos y cabañas entre árboles">
+    <source src="img/hero-720.mp4?v=3" type="video/mp4" media="(max-width: 900px)">
+    <source src="img/hero.mp4?v=3" type="video/mp4">
   </video>
   <div class="wrap">
     <h1>Descansá entre palmeras, piletas y mucho verde</h1>
@@ -317,7 +320,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <section class="band alt" id="piletas">
   <div class="wrap">
     <div class="row">
-      <div class="media"><div class="reel"><img src="img/pileta-principal.jpg" alt="Pileta con solarium y sombrillas de paja" loading="lazy" class="on"><img src="img/pileta-sombrilla.jpg" alt="Sillas bajo una sombrilla de paja junto a la pileta" loading="lazy"><img src="img/pileta-solarium.jpg" alt="Pileta con reposeras y el parque de fondo" loading="lazy"><img src="img/reposeras.jpg" alt="Reposeras sobre el solarium" loading="lazy"><img src="img/pileta-palmera.jpg" alt="Pileta con palmeras" loading="lazy"><img src="img/drone-piletas.jpg" alt="Vista aérea de las piletas" loading="lazy"></div></div>
+      <div class="media"><div class="reel"><img src="img/pileta-principal.jpg?v=3" alt="Pileta con solarium y sombrillas de paja" loading="lazy" class="on"><img src="img/pileta-sombrilla.jpg?v=3" alt="Sillas bajo una sombrilla de paja junto a la pileta" loading="lazy"><img src="img/pileta-solarium.jpg?v=3" alt="Pileta con reposeras y el parque de fondo" loading="lazy"><img src="img/reposeras.jpg?v=3" alt="Reposeras sobre el solarium" loading="lazy"><img src="img/pileta-palmera.jpg?v=3" alt="Pileta con palmeras" loading="lazy"><img src="img/drone-piletas.jpg?v=3" alt="Vista aérea de las piletas" loading="lazy"></div></div>
       <div class="txt">
         <h2 class="raya">8 piletas con solarium</h2>
         <p>Repartidas en el parque, con reposeras, sombrillas de paja y pasto alrededor. Hay lugar para todos, incluso en pleno enero.</p>
@@ -336,7 +339,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head"><h2>Quinchos</h2><p class="lead">Dos espacios con parrillas y heladeras, para una juntada con amigos o una fiesta grande.</p></div>
     <div class="row" style="margin-top:56px">
-      <div class="media"><div class="reel"><img src="img/quincho-abierto.jpg" alt="Quincho abierto con mesas de madera y parrilla de ladrillo" loading="lazy" class="on"><img src="img/quincho-mesas.jpg" alt="Mesas largas bajo el techo del quincho" loading="lazy"><img src="img/quincho-parrilla.jpg" alt="Parrillas y mesada del quincho" loading="lazy"><img src="img/quincho-parque.jpg" alt="El quincho en el parque" loading="lazy"></div><span class="chip">Abierto</span></div>
+      <div class="media"><div class="reel"><img src="img/quincho-abierto.jpg?v=3" alt="Quincho abierto con mesas de madera y parrilla de ladrillo" loading="lazy" class="on"><img src="img/quincho-mesas.jpg?v=3" alt="Mesas largas bajo el techo del quincho" loading="lazy"><img src="img/quincho-parrilla.jpg?v=3" alt="Parrillas y mesada del quincho" loading="lazy"><img src="img/quincho-parque.jpg?v=3" alt="El quincho en el parque" loading="lazy"></div><span class="chip">Abierto</span></div>
       <div class="txt">
         <h3 class="raya">Quincho abierto</h3>
         <div class="cap">60<small>personas</small></div>
@@ -363,7 +366,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <div class="head"><h2>Salones para eventos</h2><p class="lead">Dos salones para casamientos, cumpleaños, fiestas y encuentros de empresa, de 80 a 300 personas, rodeados del verde del predio.</p></div>
     <div class="sal">
       <article>
-        <div class="reel"><img src="img/grande-salon-1.jpg" alt="Salón grande con ventanales de piso a techo hacia el parque" loading="lazy" class="on"><img src="img/grande-salon-2.jpg" alt="Salón grande con columnas y luz natural" loading="lazy"><img src="img/grande-salon-3.jpg" alt="Vista del salón grande hacia los ventanales" loading="lazy"><img src="img/grande-salon-4.jpg" alt="Salón grande con aire acondicionado" loading="lazy"><img src="img/grande-salon-5.jpg" alt="Baños del salón" loading="lazy"><img src="img/grande-salon-6.jpg" alt="Baños con espejos y bachas" loading="lazy"><img src="img/grande-salon-7.jpg" alt="Baños con cubículos" loading="lazy"><img src="img/grande-salon-8.jpg" alt="Bachas de los baños" loading="lazy"><img src="img/grande-salon-9.jpg" alt="Cocina del salón" loading="lazy"><img src="img/grande-salon-10.jpg" alt="Cocina con campana y mesadas de acero" loading="lazy"></div>
+        <div class="reel"><img src="img/grande-salon-1.jpg?v=3" alt="Salón grande con ventanales de piso a techo hacia el parque" loading="lazy" class="on"><img src="img/grande-salon-2.jpg?v=3" alt="Salón grande con columnas y luz natural" loading="lazy"><img src="img/grande-salon-3.jpg?v=3" alt="Vista del salón grande hacia los ventanales" loading="lazy"><img src="img/grande-salon-4.jpg?v=3" alt="Salón grande con aire acondicionado" loading="lazy"><img src="img/grande-salon-5.jpg?v=3" alt="Baños del salón" loading="lazy"><img src="img/grande-salon-6.jpg?v=3" alt="Baños con espejos y bachas" loading="lazy"><img src="img/grande-salon-7.jpg?v=3" alt="Baños con cubículos" loading="lazy"><img src="img/grande-salon-8.jpg?v=3" alt="Bachas de los baños" loading="lazy"><img src="img/grande-salon-9.jpg?v=3" alt="Cocina del salón" loading="lazy"><img src="img/grande-salon-10.jpg?v=3" alt="Cocina con campana y mesadas de acero" loading="lazy"></div>
         <div class="tx">
           <h3>Salón Grande</h3>
           <div class="cap">300<small>personas</small></div>
@@ -373,7 +376,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
         </div>
       </article>
       <article>
-        <div class="reel"><img src="img/fuego-1.jpg" alt="Salón Al Fuego: interior con techo de troncos y ventanales" loading="lazy" class="on"><img src="img/fuego-2.jpg" alt="Deck exterior con guirnaldas de luces" loading="lazy"><img src="img/fuego-3.jpg" alt="Salón amplio con piso de madera" loading="lazy"><img src="img/fuego-4.jpg" alt="Barra del salón" loading="lazy"><img src="img/fuego-5.jpg" alt="Frente del salón" loading="lazy"></div>
+        <div class="reel"><img src="img/fuego-1.jpg?v=3" alt="Salón Al Fuego: interior con techo de troncos y ventanales" loading="lazy" class="on"><img src="img/fuego-2.jpg?v=3" alt="Deck exterior con guirnaldas de luces" loading="lazy"><img src="img/fuego-3.jpg?v=3" alt="Salón amplio con piso de madera" loading="lazy"><img src="img/fuego-4.jpg?v=3" alt="Barra del salón" loading="lazy"><img src="img/fuego-5.jpg?v=3" alt="Frente del salón" loading="lazy"></div>
         <div class="tx">
           <h3>Salón Al Fuego</h3>
           <div class="cap">80<small>personas</small></div>
@@ -390,9 +393,9 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head"><h2>Recorrido por el predio</h2><p class="lead">Caminá con nosotros entre senderos, juegos para chicos, cabañas, palmeras y piletas.</p></div>
     <div class="tour" id="tour">
-      <video id="tourVid" preload="none" playsinline poster="img/recorrido-poster.jpg" aria-label="Video del recorrido por el predio">
-        <source src="img/recorrido-720.mp4" type="video/mp4" media="(max-width: 900px)">
-        <source src="img/recorrido.mp4" type="video/mp4">
+      <video id="tourVid" preload="none" playsinline poster="img/recorrido-poster.jpg?v=3" aria-label="Video del recorrido por el predio">
+        <source src="img/recorrido-720.mp4?v=3" type="video/mp4" media="(max-width: 900px)">
+        <source src="img/recorrido.mp4?v=3" type="video/mp4">
       </video>
       <button class="play" id="tourPlay" aria-label="Reproducir el recorrido"><span><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span><b>Ver recorrido</b><small>36 segundos</small></button>
     </div>
@@ -442,7 +445,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><a class="brand" href="#inicio"><img src="img/emblema.png" alt="">Cabañas del Parador</a><p style="margin-top:14px">Parador del Paraná · Naturaleza y servicios</p></div>
+      <div><a class="brand" href="#inicio"><img src="img/emblema.png?v=3" alt="">Cabañas del Parador</a><p style="margin-top:14px">Parador del Paraná · Naturaleza y servicios</p></div>
       <div><h4>El complejo</h4><ul><li><a href="#cabanas">Cabañas</a></li><li><a href="#piletas">Piletas</a></li><li><a href="#quinchos">Quinchos</a></li><li><a href="#salones">Salones</a></li></ul></div>
       <div><h4>Contacto</h4><ul><li>WhatsApp 343 461-2826</li><li><a href="https://www.instagram.com/paradordelparana/">@paradordelparana</a></li><li>Paraná, Entre Ríos</li></ul></div>
       <div><h4>Reservas</h4><ul><li><a href="#reservas">Consultar disponibilidad</a></li><li><a href="#galeria">Galería de fotos</a></li></ul></div>
@@ -494,7 +497,7 @@ const cabs=[
    fotos:[['grande-1','Frente de las cabañas grandes'],['grande-2','Cabaña grande de noche'],['grande-3','Comedor con escalera a la planta alta'],['grande-4','Comedor, cocina y TV vistos desde arriba'],['grande-5','Dormitorio con cama matrimonial y cucheta'],['grande-6','Dormitorio en planta alta con cuchetas']]}
 ];
 const car=$('car');
-car.innerHTML=cabs.map(c=>`<article class="slide"><img class="bg" src="img/${c.img}.jpg" alt="" aria-hidden="true"><div class="stage"><div class="reel" data-c="${cabs.indexOf(c)}">${(c.fotos||[[c.img,c.n]]).map((f,j)=>`<img src="img/${f[0]}.jpg" alt="${f[1]}" ${j?'loading="lazy"':''} class="${j?'':'on'}">`).join('')}</div><div class="card"><span class="pax"><svg class="i"><use href="#user"/></svg>${c.pax}</span><h3>${c.n}</h3><p>${c.d}</p>${c.inc?`<ul class="inc">${c.inc.map(x=>`<li><svg class="i"><use href="#ok"/></svg>${x}</li>`).join('')}</ul>`:''}<div class="acts2">${c.fotos?`<button class="vf" data-c="${cabs.indexOf(c)}"><svg class="i" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 16-5-5-8 8"/></g></svg>Ver ${c.fotos.length} fotos</button>`:''}<a class="link" href="${wa('¡Hola! Quisiera consultar por una '+c.n.toLowerCase()+' ('+c.pax.toLowerCase()+').')}">Consultar <svg class="i"><use href="#der"/></svg></a></div></div></div></article>`).join('');
+car.innerHTML=cabs.map(c=>`<article class="slide"><img class="bg" src="img/${c.img}.jpg?v=3" alt="" aria-hidden="true"><div class="stage"><div class="reel" data-c="${cabs.indexOf(c)}">${(c.fotos||[[c.img,c.n]]).map((f,j)=>`<img src="img/${f[0]}.jpg?v=3" alt="${f[1]}" ${j?'loading="lazy"':''} class="${j?'':'on'}">`).join('')}</div><div class="card"><span class="pax"><svg class="i"><use href="#user"/></svg>${c.pax}</span><h3>${c.n}</h3><p>${c.d}</p>${c.inc?`<ul class="inc">${c.inc.map(x=>`<li><svg class="i"><use href="#ok"/></svg>${x}</li>`).join('')}</ul>`:''}<div class="acts2">${c.fotos?`<button class="vf" data-c="${cabs.indexOf(c)}"><svg class="i" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 16-5-5-8 8"/></g></svg>Ver ${c.fotos.length} fotos</button>`:''}<a class="link" href="${wa('¡Hola! Quisiera consultar por una '+c.n.toLowerCase()+' ('+c.pax.toLowerCase()+').')}">Consultar <svg class="i"><use href="#der"/></svg></a></div></div></div></article>`).join('');
 document.querySelectorAll('.reel img').forEach(im=>{const f=()=>{if(im.naturalHeight>im.naturalWidth)im.classList.add('port')};im.complete?f():im.addEventListener('load',f)});
 $('dots').innerHTML=cabs.map((c,i)=>`<button aria-label="Ver ${c.n}" data-i="${i}"></button>`).join('');
 const slides=[...car.children],dots=[...$('dots').children];
@@ -524,12 +527,12 @@ document.querySelectorAll('.reel').forEach((r,n)=>{
 /* galería */
 const fotos=[['drone-piletas', 'Vista aérea de las piletas'], ['cabanas-palmeras-parque', 'Cabañas, palmeras y piletas al fondo'], ['pileta-principal', 'Pileta con solarium'], ['senderos-cabanas', 'Sendero entre las cabañas'], ['recepcion-frente', 'Recepción de Cabañas del Parador'], ['cabanas-palmeras', 'Cabañas entre palmeras'], ['predio-arboleda', 'Arboleda del predio'], ['juegos', 'Juegos para chicos'], ['pileta-sombrilla', 'Sombrillas de paja junto a la pileta'], ['confiteria', 'Confitería del predio'], ['parque-piletas', 'Parque y piletas al fondo'], ['senderos-vertical', 'Senderos del predio'], ['quincho-parque', 'Quincho en el parque'], ['cabanas-nubes', 'Cabañas y parque'], ['pileta-solarium', 'Reposeras y parque'], ['arboleda', 'Arboleda y senderos'], ['cabanas-parque', 'Cabañas desde el parque'], ['parque-sol', 'Parque al sol'], ['fuego-2', 'Deck con guirnaldas de luces'], ['drone-vertical', 'Las 8 piletas desde arriba']];
 const strip=$('strip');
-strip.innerHTML=fotos.map((f,i)=>`<button data-i="${i}" aria-label="Ver foto: ${f[1]}"><img src="img/${f[0]}.jpg" alt="${f[1]}" loading="lazy"></button>`).join('');
+strip.innerHTML=fotos.map((f,i)=>`<button data-i="${i}" aria-label="Ver foto: ${f[1]}"><img src="img/${f[0]}.jpg?v=3" alt="${f[1]}" loading="lazy"></button>`).join('');
 const step=d=>strip.scrollBy({left:d*strip.clientWidth*.8,behavior:'smooth'});
 $('gPrev').onclick=()=>step(-1);$('gNext').onclick=()=>step(1);
 strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 const lb=$('lb'),lbImg=$('lbImg');let cur=0,set=fotos;
-const show=i=>{cur=(i+set.length)%set.length;lbImg.src='img/'+set[cur][0]+'.jpg';lbImg.alt=set[cur][1]};
+const show=i=>{cur=(i+set.length)%set.length;lbImg.src='img/'+set[cur][0]+'.jpg?v=3';lbImg.alt=set[cur][1]};
 const open=(s,i)=>{set=s;show(i);lb.classList.add('on');$('lbX').focus()};
 strip.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(fotos,+b.dataset.i)});
 car.addEventListener('click',e=>{const b=e.target.closest('.vf');if(b)open(cabs[+b.dataset.c].fotos,0)});
