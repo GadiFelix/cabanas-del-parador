@@ -13,9 +13,9 @@
 <meta name="theme-color" content="#0a72b5">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cabañas del Parador · Paraná, Entre Ríos">
-<meta property="og:description" content="33 cabañas de madera, 8 piletas con solarium, quinchos y salones para eventos de hasta 300 personas.">
+<meta property="og:description" content="33 cabañas de madera, 8 piletas con solárium, quinchos y salones para eventos de hasta 300 personas.">
 <meta property="og:image" content="img/thumb.jpg">
-<meta name="description" content="Cabañas del Parador: 33 cabañas de madera para 2 a 10 personas, 8 piletas con solarium, quinchos y salones para eventos, en Paraná, Entre Ríos.">
+<meta name="description" content="Cabañas del Parador: 33 cabañas de madera para 2 a 10 personas, 8 piletas con solárium, quinchos y salones para eventos, en Paraná, Entre Ríos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
@@ -260,12 +260,12 @@ header .btn{min-height:42px;padding:0 16px}
 /* servicios */
 .servicios{padding:clamp(40px,5vw,64px) max(5vw,16px);background:var(--noche);color:#fff}
 .servicios h2{font-size:clamp(26px,3vw,34px);text-align:center}
-.srv{list-style:none;padding:0;margin:28px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px}
+.srv{list-style:none;padding:0;margin:28px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:960px}
 @media(max-width:820px){.srv{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.srv li{display:flex;align-items:center;gap:12px;background:#ffffff0f;border:1px solid #ffffff1f;border-radius:10px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.3}
+.srv li{display:flex;align-items:flex-start;gap:14px;background:#ffffff0f;border:1px solid #ffffff1f;border-radius:10px;padding:16px 18px;font-weight:700;font-size:15px;line-height:1.3}
 .si{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sol);color:#1f2328;display:grid;place-items:center}
 .si svg{width:22px;height:22px}
-@media(max-width:480px){.srv{grid-template-columns:repeat(2,minmax(0,1fr))}.srv li{font-size:14px;padding:10px;gap:9px}.si{width:34px;height:34px}.si svg{width:19px;height:19px}}
+@media(max-width:600px){.srv{grid-template-columns:minmax(0,1fr)}.srv li{font-size:14px;padding:10px;gap:9px}.si{width:34px;height:34px}.si svg{width:19px;height:19px}}
 
 /* preguntas frecuentes */
 .faq-wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -304,6 +304,10 @@ header .btn{min-height:42px;padding:0 16px}
 .reservas-cta form{color:var(--ink)}
 .bar{transition:transform .3s}
 .bar.off{transform:translateY(110%)}
+.srv li b{display:block;font-size:16px;line-height:1.25}
+.srv li small{display:block;font-weight:500;font-size:14px;line-height:1.4;color:#c3d3e0;margin-top:3px}
+.srv-lead{text-align:center;color:#c3d3e0;margin-top:10px;font-size:17px}
+@media(max-width:480px){.srv li b{font-size:14px}.srv li small{font-size:13px}}
 /* galería */
 .gal-top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .gal-nav{display:flex;gap:10px}
@@ -379,6 +383,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <symbol id="s-juego" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 21 9 4h6l5 17M7 11h10M12 4v8M10 12l-2 4h8l-2-4"/></g></symbol>
   <symbol id="s-cafe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9ZM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></g></symbol>
   <symbol id="s-recep" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6M10 6h4"/></g></symbol>
+  <symbol id="s-ypf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 8h6"/><path d="M14 11h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0V9l-3-3"/></g></symbol>
   <symbol id="izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></symbol>
   <symbol id="der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
 </svg>
@@ -422,19 +427,20 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <section class="servicios" aria-label="Servicios del complejo">
   <div class="wrap">
     <h2>Servicios del complejo</h2>
-    <ul class="srv"><li><span class="si"><svg><use href="#s-wifi"/></svg></span>Wi‑Fi en todas las cabañas</li><li><span class="si"><svg><use href="#s-auto"/></svg></span>Estacionamiento gratuito</li><li><span class="si"><svg><use href="#s-pata"/></svg></span>Se admiten mascotas</li><li><span class="si"><svg><use href="#s-juego"/></svg></span>Juegos para chicos</li><li><span class="si"><svg><use href="#s-cafe"/></svg></span>Confitería</li><li><span class="si"><svg><use href="#s-recep"/></svg></span>Recepción</li></ul>
+    <p class="srv-lead">Todo lo que necesitás para disfrutar tu estadía, en un mismo lugar.</p>
+    <ul class="srv"><li><span class="si"><svg><use href="#s-pile"/></svg></span><div><b>8 piletas con solárium</b><small>Distribuidas en el parque, con reposeras y sombrillas de paja.</small></div></li><li><span class="si"><svg><use href="#s-fuego"/></svg></span><div><b>2 quinchos equipados</b><small>Con parrillas y heladeras, para 60 y 120 personas.</small></div></li><li><span class="si"><svg><use href="#s-ypf"/></svg></span><div><b>Estación de servicio YPF</b><small>Abierta las 24 horas, con tienda Full, en el mismo predio.</small></div></li><li><span class="si"><svg><use href="#s-wifi"/></svg></span><div><b>Wi‑Fi</b><small>Conexión inalámbrica en todas las cabañas.</small></div></li><li><span class="si"><svg><use href="#s-auto"/></svg></span><div><b>Estacionamiento</b><small>Sin cargo y dentro del complejo.</small></div></li><li><span class="si"><svg><use href="#s-pata"/></svg></span><div><b>Pet friendly</b><small>Tu mascota también es bienvenida.</small></div></li><li><span class="si"><svg><use href="#s-juego"/></svg></span><div><b>Área de juegos</b><small>Hamacas, tobogán y mangrullo para los más chicos.</small></div></li><li><span class="si"><svg><use href="#s-cafe"/></svg></span><div><b>Patio de comidas</b><small>María Catalina, a pasos de tu cabaña.</small></div></li><li><span class="si"><svg><use href="#s-recep"/></svg></span><div><b>Recepción</b><small>Atención personalizada durante toda tu estadía.</small></div></li></ul>
   </div>
 </section>
 
 <section class="band alt" id="piletas">
   <div class="wrap">
     <div class="row">
-      <div class="media"><div class="reel"><img src="img/pileta-principal.webp?v=5" alt="Pileta con solarium y sombrillas de paja" loading="lazy" class="on"><img src="img/pileta-sombrilla.webp?v=5" alt="Sillas bajo una sombrilla de paja junto a la pileta" loading="lazy"><img src="img/pileta-solarium.webp?v=5" alt="Pileta con reposeras y el parque de fondo" loading="lazy"><img src="img/reposeras.webp?v=5" alt="Reposeras sobre el solarium" loading="lazy"><img src="img/pileta-palmera.webp?v=5" alt="Pileta con palmeras" loading="lazy"><img src="img/drone-piletas.webp?v=5" alt="Vista aérea de las piletas" loading="lazy"></div></div>
+      <div class="media"><div class="reel"><img src="img/pileta-principal.webp?v=5" alt="Pileta con solárium y sombrillas de paja" loading="lazy" class="on"><img src="img/pileta-sombrilla.webp?v=5" alt="Sillas bajo una sombrilla de paja junto a la pileta" loading="lazy"><img src="img/pileta-solarium.webp?v=5" alt="Pileta con reposeras y el parque de fondo" loading="lazy"><img src="img/reposeras.webp?v=5" alt="Reposeras sobre el solárium" loading="lazy"><img src="img/pileta-palmera.webp?v=5" alt="Pileta con palmeras" loading="lazy"><img src="img/drone-piletas.webp?v=5" alt="Vista aérea de las piletas" loading="lazy"></div></div>
       <div class="txt">
-        <h2 class="raya">8 piletas con solarium</h2>
+        <h2 class="raya">8 piletas con solárium</h2>
         <p>Repartidas en el parque, con reposeras, sombrillas de paja y pasto alrededor. Hay lugar para todos, incluso en pleno enero.</p>
         <ul class="check">
-          <li><svg class="i"><use href="#ok"/></svg>Solarium con reposeras en cada pileta</li>
+          <li><svg class="i"><use href="#ok"/></svg>Solárium con reposeras en cada pileta</li>
           <li><svg class="i"><use href="#ok"/></svg>Sombrillas de paja y sillas en el parque</li>
           <li><svg class="i"><use href="#ok"/></svg>A pasos de las cabañas y los quinchos</li>
         </ul>
@@ -697,7 +703,7 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.fo
 /* recorrido */
 {const t=$('tour'),v=$('tourVid');v.muted=true;const go=()=>{t.classList.add('on');v.play().catch(()=>{})};$('tourPlay').onclick=go;v.addEventListener('click',()=>{if(v.paused)v.play().catch(()=>{});else{v.pause();t.classList.remove('on')}});v.addEventListener('play',()=>{t.classList.add('on');if(!hv.paused)hv.pause()});v.addEventListener('ended',()=>{t.classList.remove('on');v.currentTime=0;hv.play().catch(()=>{})})}
 /* galería */
-const fotos=[['drone-piletas', 'Vista aérea de las piletas'], ['cabanas-palmeras-parque', 'Cabañas, palmeras y piletas al fondo'], ['pileta-principal', 'Pileta con solarium'], ['senderos-cabanas', 'Sendero entre las cabañas'], ['recepcion-frente', 'Recepción de Cabañas del Parador'], ['cabanas-palmeras', 'Cabañas entre palmeras'], ['predio-arboleda', 'Arboleda del predio'], ['juegos', 'Juegos para chicos'], ['pileta-sombrilla', 'Sombrillas de paja junto a la pileta'], ['confiteria', 'Confitería del predio'], ['parque-piletas', 'Parque y piletas al fondo'], ['senderos-vertical', 'Senderos del predio'], ['quincho-parque', 'Quincho en el parque'], ['cabanas-nubes', 'Cabañas y parque'], ['pileta-solarium', 'Reposeras y parque'], ['arboleda', 'Arboleda y senderos'], ['cabanas-parque', 'Cabañas desde el parque'], ['parque-sol', 'Parque al sol'], ['fuego-2', 'Deck con guirnaldas de luces'], ['drone-vertical', 'Las 8 piletas desde arriba']];
+const fotos=[['drone-piletas', 'Vista aérea de las piletas'], ['cabanas-palmeras-parque', 'Cabañas, palmeras y piletas al fondo'], ['pileta-principal', 'Pileta con solárium'], ['senderos-cabanas', 'Sendero entre las cabañas'], ['recepcion-frente', 'Recepción de Cabañas del Parador'], ['cabanas-palmeras', 'Cabañas entre palmeras'], ['predio-arboleda', 'Arboleda del predio'], ['juegos', 'Juegos para chicos'], ['pileta-sombrilla', 'Sombrillas de paja junto a la pileta'], ['confiteria', 'Patio de comidas María Catalina'], ['parque-piletas', 'Parque y piletas al fondo'], ['senderos-vertical', 'Senderos del predio'], ['quincho-parque', 'Quincho en el parque'], ['cabanas-nubes', 'Cabañas y parque'], ['pileta-solarium', 'Reposeras y parque'], ['arboleda', 'Arboleda y senderos'], ['cabanas-parque', 'Cabañas desde el parque'], ['parque-sol', 'Parque al sol'], ['fuego-2', 'Deck con guirnaldas de luces'], ['drone-vertical', 'Las 8 piletas desde arriba']];
 const strip=$('strip');
 strip.innerHTML=fotos.map((f,i)=>`<button data-i="${i}" aria-label="Ver foto: ${f[1]}"><img src="img/${f[0]}.webp?v=5" alt="${f[1]}" loading="lazy"></button>`).join('');
 const step=d=>strip.scrollBy({left:d*strip.clientWidth*.8,behavior:'smooth'});
@@ -708,7 +714,7 @@ const show=i=>{cur=(i+set.length)%set.length;lbImg.src='img/'+set[cur][0]+'.webp
 const open=(s,i)=>{set=s;show(i);lb.classList.add('on');$('lbX').focus()};
 strip.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(fotos,+b.dataset.i)});
 car.addEventListener('click',e=>{const b=e.target.closest('.vf');if(b)open(cabs[+b.dataset.c].fotos,0)});
-const SAL={piletas:[['pileta-principal', 'Pileta con solarium y sombrillas de paja'], ['pileta-sombrilla', 'Sillas bajo una sombrilla de paja junto a la pileta'], ['pileta-solarium', 'Pileta con reposeras y el parque de fondo'], ['reposeras', 'Reposeras sobre el solarium'], ['pileta-palmera', 'Pileta con palmeras'], ['drone-piletas', 'Vista aérea de las piletas']],quincho:[['quincho-abierto', 'Quincho abierto con mesas de madera y parrilla de ladrillo'], ['quincho-mesas', 'Mesas largas bajo el techo del quincho'], ['quincho-parrilla', 'Parrillas y mesada del quincho'], ['quincho-parque', 'El quincho en el parque']],grande:[['grande-salon-1', 'Salón grande con ventanales de piso a techo hacia el parque'], ['grande-salon-2', 'Salón grande con columnas y luz natural'], ['grande-salon-3', 'Vista del salón grande hacia los ventanales'], ['grande-salon-4', 'Salón grande con aire acondicionado'], ['grande-salon-5', 'Baños del salón'], ['grande-salon-6', 'Baños con espejos y bachas'], ['grande-salon-7', 'Baños con cubículos'], ['grande-salon-8', 'Bachas de los baños'], ['grande-salon-9', 'Cocina del salón'], ['grande-salon-10', 'Cocina con campana y mesadas de acero']],fuego:[['fuego-1', 'Salón Al Fuego: interior con techo de troncos y ventanales'], ['fuego-2', 'Deck exterior con guirnaldas de luces'], ['fuego-3', 'Salón amplio con piso de madera'], ['fuego-4', 'Barra del salón'], ['fuego-5', 'Frente del salón']]};
+const SAL={piletas:[['pileta-principal', 'Pileta con solárium y sombrillas de paja'], ['pileta-sombrilla', 'Sillas bajo una sombrilla de paja junto a la pileta'], ['pileta-solarium', 'Pileta con reposeras y el parque de fondo'], ['reposeras', 'Reposeras sobre el solárium'], ['pileta-palmera', 'Pileta con palmeras'], ['drone-piletas', 'Vista aérea de las piletas']],quincho:[['quincho-abierto', 'Quincho abierto con mesas de madera y parrilla de ladrillo'], ['quincho-mesas', 'Mesas largas bajo el techo del quincho'], ['quincho-parrilla', 'Parrillas y mesada del quincho'], ['quincho-parque', 'El quincho en el parque']],grande:[['grande-salon-1', 'Salón grande con ventanales de piso a techo hacia el parque'], ['grande-salon-2', 'Salón grande con columnas y luz natural'], ['grande-salon-3', 'Vista del salón grande hacia los ventanales'], ['grande-salon-4', 'Salón grande con aire acondicionado'], ['grande-salon-5', 'Baños del salón'], ['grande-salon-6', 'Baños con espejos y bachas'], ['grande-salon-7', 'Baños con cubículos'], ['grande-salon-8', 'Bachas de los baños'], ['grande-salon-9', 'Cocina del salón'], ['grande-salon-10', 'Cocina con campana y mesadas de acero']],fuego:[['fuego-1', 'Salón Al Fuego: interior con techo de troncos y ventanales'], ['fuego-2', 'Deck exterior con guirnaldas de luces'], ['fuego-3', 'Salón amplio con piso de madera'], ['fuego-4', 'Barra del salón'], ['fuego-5', 'Frente del salón']]};
 document.querySelectorAll('.vf-s').forEach(b=>b.onclick=()=>open(SAL[b.dataset.s],0));
 const close=()=>lb.classList.remove('on');
 $('lbX').onclick=close;$('lbP').onclick=()=>show(cur-1);$('lbN').onclick=()=>show(cur+1);
